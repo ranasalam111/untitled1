@@ -35,6 +35,6 @@ public class Main {
 
 //     for(int e:num)
 //         System.out.println(e);
-
+//ok
     }
 }
